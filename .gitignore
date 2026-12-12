@@ -1,0 +1,10 @@
+# secrets and local settings
+.env
+.env.*
+.vercel
+.claude/
+
+# editor / OS
+.DS_Store
+Thumbs.db
+node_modules/
